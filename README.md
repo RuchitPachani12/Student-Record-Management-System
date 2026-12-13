@@ -214,4 +214,5 @@ Note: The current version supports saving student records. Automatic loading of 
 
 ## Author
 
-Student Record Management System
+Ruchit Panchani
+
